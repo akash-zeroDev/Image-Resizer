@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="upload-box">
+            <input class="hide" type="file" accept="Image/*">
+            <img class="up_img" src="upload.png" alt="Uplaod it ">
+            <p>Browser files to uplaod</p>
+        </div>
+        <div class="content">
+            <div class="row size">
+                <div class="column width">
+                    <label>Width</label>
+                    <input type="number">
+                </div>
+                <div class="column height">
+                    <label>Height</label>
+                    <input type="number">
+                </div>
+            </div>
+
+            <div class="row checkbox">
+                
+                <div class="column quality">
+                    <input type="checkbox" id="quality">
+                    <label for="quality">Reduce quality</label>
+                </div> 
+            </div>
+            <button class="dwn-btn">Download Image</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
